@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bebidas Hidratantes Premium</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Hero / Banner -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Refresca Tu Día con Hidratación Natural</h1>
+            <p>Descubre sabores que revitalizan tu energía y mantienen tu cuerpo al 100%.</p>
+            <a href="#productos" class="btn">Ver Productos</a>
+        </div>
+    </header>
+
+    <!-- Sección de Productos -->
+    <section id="productos" class="productos-section">
+        <h2>Nuestras Bebidas</h2>
+        <div class="productos-grid">
+            <!-- Ejemplo de producto con imagen -->
+            <div class="producto-card">
+                <img src="https://c.pxhere.com/images/57/ee/6283fd9896e8eb75b072dffc6d4e-1454695.jpg!d" alt="Bebida Hidratante" />
+                <h3>Hidratante Natural</h3>
+                <p>Electrolitos y vitaminas para tu rutina diaria.</p>
+                <span class="precio">$2.99</span>
+            </div>
+
+            <div class="producto-card">
+                <img src="https://pixabay.com/get/g673c1d09faf7246d7c9b112c0f3af6970716507d1a0d7574ca37f4839ba3a3f76581a06d90d1eba0ae3d47934f282610_640.jpg" alt="Agua Refrescante">
+                <h3>Agua Refrescante</h3>
+                <p>Ligera, pura y revitalizante.</p>
+                <span class="precio">$1.99</span>
+            </div>
+
+            <div class="producto-card">
+                <img src="https://pixabay.com/get/g8f3427cc63a7091d52cc1f5226dc4c33b133d6bb5f331e97586e1eebd3232aa3_640.jpg" alt="Bebida Energizante">
+                <h3>Sabor Tropical</h3>
+                <p>Infusión natural con frutos tropicales.</p>
+                <span class="precio">$3.49</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beneficios -->
+    <section class="beneficios-section">
+        <h2>¿Por qué Elegirnos?</h2>
+        <ul>
+            <li>Rehidratación rápida</li>
+            <li>Sin azúcares añadidos</li>
+            <li>Ingredientes naturales y refrescantes</li>
+            <li>Aptas para deporte, trabajo o descanso</li>
+        </ul>
+    </section>
+
+    <!-- Formulario de contacto / suscripción -->
+    <section class="contacto-section">
+        <h2>¿Quieres más información?</h2>
+        <form>
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" placeholder="Tu nombre..." required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Tu correo..." required>
+
+            <button type="submit" class="btn">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Bebidas Hidratantes Premium. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
